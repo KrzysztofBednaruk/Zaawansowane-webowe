@@ -1,4 +1,5 @@
 {
+  "type": "module",
   "name": "zaawansowane-webowe",
   "version": "1.0.0",
   "description": "",
@@ -15,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/KrzysztofBednaruk/Zaawansowane-webowe/issues"
   },
-  "homepage": "https://github.com/KrzysztofBednaruk/Zaawansowane-webowe#readme"
+  "homepage": "https://github.com/KrzysztofBednaruk/Zaawansowane-webowe#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
